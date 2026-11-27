@@ -1,0 +1,10 @@
+**node_modules
+
+# Composer dependencies (run: composer install)
+/vendor/
+
+# Local secrets (copy app/config/mail.local.example.php)
+app/config/mail.local.php
+
+# Runtime logs (emails written by MAIL_DRIVER=log)
+app/logs/
